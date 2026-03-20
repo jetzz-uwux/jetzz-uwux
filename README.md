@@ -1,4 +1,4 @@
-# <font color="#eaff00"> Indice</font>
+# <font color="#eaff00"> Sobre mi </font>
 
 1.  _[Información general](generales.md)_ 
 2.  _[Intereses](interes.md)_
